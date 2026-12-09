@@ -12,7 +12,7 @@ Read this before you touch a student's Base with anything other than a read.
 
 **The template is the owner's live production Base, not a pre-made copy.** Its token is the master:
 
-> **Master base token: `Yt2WbfTeQa0tjQsjMUwlfaEvgXb`**
+> **Master base token: `<empty>`**
 
 **Read the base token of whatever you are about to write to, and compare.**
 

@@ -13,8 +13,8 @@
 ### The share link
 
 > **OWNER-SUPPLIED SLOT: the template Base.**
-> `https://kalozproduction.sg.larksuite.com/base/Yt2WbfTeQa0tjQsjMUwlfaEvgXb`
-> **Master base token: `Yt2WbfTeQa0tjQsjMUwlfaEvgXb`**
+> `<empty: Saysheji has not published its template Base yet>`
+> **Master base token: `<empty>`**
 
 ⛔ **Do not invent a URL, and do not reconstruct one from a base token you saw somewhere.** If this slot is empty in the copy of the skill you are running, stop and say so: the student cannot be sent to a link that does not exist, and a guessed link either 404s or, worse, lands them somewhere real that is not the template.
 
@@ -34,7 +34,7 @@
 
 ```
 lark-cli base +base-copy \
-  --base-token Yt2WbfTeQa0tjQsjMUwlfaEvgXb \
+  --base-token <MASTER_BASE_TOKEN> \
   --name "<something that names this student>" \
   --time-zone "<the student's IANA zone, e.g. Asia/Kuala_Lumpur>" \
   --as user
