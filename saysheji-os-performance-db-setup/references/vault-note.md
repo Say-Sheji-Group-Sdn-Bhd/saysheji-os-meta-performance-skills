@@ -16,7 +16,7 @@ This note is the only durable output of the whole setup. The Base lives in Lark,
 
 ⛔ **Do not degrade to writing a plain note somewhere sensible.** This is the tempting failure and it is worse than stopping. A note in a shape the vault does not recognise is invisible to every mechanism that would otherwise keep it alive: it is not in any family, so the weekly maintenance pass has no opinion about it, nothing checks it, and `saysheji-os-performance-analysis` looking for an IT-Systems note will not find it. You would have produced a file that reads as done and behaves as nothing.
 
-⛔ **Do not offer to amend the student's doctrine to make room.** Changing that vault's law is the owner's call, taken with `saysheji-os-vault-guardian`, and it is not part of this job.
+⛔ **Do not offer to amend the student's doctrine to make room.** Changing that vault's law is the owner's call, taken with `boss-pa-vault-guardian`, and it is not part of this job.
 
 ---
 
@@ -41,7 +41,7 @@ This note is the only durable output of the whole setup. The Base lives in Lark,
 
 **Read the required and optional keys off the student's own section 8 at write time, and write exactly what it declares.** `holder` is a known optional on that family and is a reasonable place to record who owns the ad account, if that section still declares it. ⛔ Do not hardcode a key list in this file, do not carry one in your head from a previous student, and do not reuse the list from the last time you ran this. Section 8 is amendable and amending it is the whole point of it being the single source.
 
-⛔ **Never invent a `type:`.** An undeclared type is a hard BLOCK from the frontmatter guard, unlike an undeclared extra key, which is only flagged for the session to judge. If section 8 has no `it-system` family in it, this vault's constitution is older than the family this note needs. Say that plainly, say that `saysheji-os-vault-guardian` is who opens that door, and stop. ⛔ Do not improvise a family. ⛔ Do not write the note anyway.
+⛔ **Never invent a `type:`.** An undeclared type is a hard BLOCK from the frontmatter guard, unlike an undeclared extra key, which is only flagged for the session to judge. If section 8 has no `it-system` family in it, this vault's constitution is older than the family this note needs. Say that plainly, say that `boss-pa-vault-guardian` is who opens that door, and stop. ⛔ Do not improvise a family. ⛔ Do not write the note anyway.
 
 ---
 
